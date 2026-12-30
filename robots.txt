@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://zakariamekkaoui.github.io/guide-dentaire-casablanca/sitemap.xml
+Sitemap: https://guide-dentaire-casablanca.github.io/sitemap.xml
